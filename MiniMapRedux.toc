@@ -1,0 +1,71 @@
+## Interface: 120100, 120105, 16001, 50504, 38000, 20506, 11508, 11509
+## Title: |cFFFF0000Mini|rMap|cFF33CCFFRedux
+## Notes: Modern minimap enhancement with data texts and button management
+## Notes-esES: Mejora del minimapa moderno con textos de datos y gestión de botones
+## Notes-esMX: Mejora del minimapa moderno con textos de datos y gestión de botones
+## Notes-frFR: Amélioration moderne de la minicarte avec textes de données et gestion des boutons
+## Notes-ptBR: Aprimoramento moderno do minimapa com textos de dados e gerenciamento de botões
+## Notes-ruRU: Современное улучшение мини-карты с текстами данных и управлением кнопками
+## Author: RenZhi
+## Version: 06.12.26
+## IconTexture: Interface\Icons\INV_Misc_Map02.blp
+## Category-enUS: User Interface
+## Category-deDE: Benutzerinterface
+## Category-esES: Interfaz de usuario
+## Category-esMX: Interfaz de usuario
+## Category-frFR: Interface utilisateur
+## Category-itIT: Interfaccia utente
+## Category-koKR: 사용자 인터페이스
+## Category-ptBR: Interface do usuário
+## Category-ruRU: Интерфейс пользователя
+## Category-zhCN: 用户界面
+## Category-zhTW: 使用者介面
+## SavedVariables: MiniMapReduxDB, MiniMapRedux_GoldTrackerDB
+Core\Core.lua
+Core\Version.lua
+
+UI\Config.lua
+API\Minimap.lua
+Core\ButtonManager.lua
+Data\DataTexts.lua
+
+UI\Settings.lua
+UI\Pages.lua
+UI\Overview.lua
+
+Data\Friends.lua
+Data\Memory.lua
+Data\Performance.lua
+Data\Clock.lua
+Data\Gold.lua
+Data\Coordinates.lua
+Data\Durability.lua
+Data\Guild.lua
+Data\Mail.lua
+Data\Experience.lua
+Data\Bags.lua
+Data\Talents.lua
+Data\Reputation.lua
+Data\Currency.lua
+Data\Session.lua
+Data\ItemLevel.lua
+Data\Housing.lua
+Data\LootSpec.lua
+Data\Keystone.lua
+Data\Vault.lua
+Data\Speed.lua
+Data\WoWToken.lua
+Data\Repair.lua
+Data\Quests.lua
+Data\Professions.lua
+Data\PvPRating.lua
+Data\Lockouts.lua
+Data\Delves.lua
+Data\Renown.lua
+Data\Played.lua
+Data\Calendar.lua
+Data\Volume.lua
+Data\QueueMaster.lua
+Data\Zone.lua
+
+MiniMapRedux.lua

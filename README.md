@@ -50,3 +50,7 @@ The gold tracker remembers each character's money. If a character transfers or i
 ## Installing
 
 Download the latest release and unzip it into your `Interface\AddOns` folder, so that you end up with `Interface\AddOns\MiniMapRedux`. Then restart the game or type `/reload`.
+
+## Licence
+
+All rights reserved. You are welcome to download and use the addon, but please do not copy, change or re-upload it without permission. See the LICENSE file for the details.

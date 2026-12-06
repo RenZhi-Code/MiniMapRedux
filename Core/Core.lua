@@ -1,4 +1,4 @@
-local MiniMapRedux = { modules = {}, version = "06.12.26" }
+local MiniMapRedux = { modules = {}, version = "07.12.26" }
 
 function MiniMapRedux.export(name, module)
     if MiniMapRedux.modules[name] then error("MiniMapRedux: module already exists: " .. name) end

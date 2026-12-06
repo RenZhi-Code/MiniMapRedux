@@ -46,7 +46,7 @@ SlashCmdList["MINIMAPREDUX"] = function(msg)
     elseif cmd == "datatexts" or cmd == "datatext" then
         import("DataTexts"):RefreshDataTexts()
     else
-        print("|cFF33CCFFMiniMapRedux|r: /mmr [config | bar | buttons collect | databars on/off | showbars | gold [remove n | reset | prune] | reset]")
+        print("|cFFFFD100MiniMapRedux|r: /mmr [config | bar | buttons collect | databars on/off | showbars | gold [remove n | reset | prune] | reset]")
     end
 end
 
@@ -82,5 +82,5 @@ f:SetScript("OnEvent", function(self, event, name)
     C_Timer.After(0.5, import("ButtonManager").CollectMinimapButtons)
     import("DataTexts"):RequestRefresh()
 
-    print("|cFFFF0000Mini|rMap|cFF33CCFFRedux|r loaded (" .. MMR.clientLabel .. "). Type |cFF00FF00/mmr|r for settings")
+    print("|cFFFFD100MiniMapRedux|r loaded (" .. MMR.clientLabel .. "). Type |cFF00FF00/mmr|r for settings")
 end)

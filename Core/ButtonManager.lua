@@ -926,7 +926,7 @@ local function ToggleButtonBar()
     local hidden = not Options:get("buttonBarManuallyHidden")
     Options:set("buttonBarManuallyHidden", hidden)
     UpdateBarVisibility()
-    print("|cFF33CCFFMiniMapRedux|r: Button bar " .. (hidden and "hidden" or "shown")
+    print("|cFFFFD100MiniMapRedux|r: Button bar " .. (hidden and "hidden" or "shown")
         .. ". Middle-click the minimap or type /mmr bar to toggle.")
     return hidden
 end

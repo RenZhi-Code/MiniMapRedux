@@ -1,7 +1,7 @@
 local MiniMapRedux = _G.MiniMapRedux
 local DataTexts = MiniMapRedux.import("DataTexts")
 
-local PREFIX = "|cFF33CCFFMiniMapRedux|r: "
+local PREFIX = "|cFFFFD100MiniMapRedux|r: "
 
 local money, warbank = 0, 0
 local ready = false

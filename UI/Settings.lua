@@ -493,7 +493,8 @@ function Settings:Create()
 
     local title = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalHuge")
     title:SetPoint("LEFT", titleBg, "LEFT", 16, 0)
-    title:SetText("|cFFFF3333Mini|r|cFFFFFFFFMap|r|cFF33CCFFRedux|r")
+    title:SetText("MiniMapRedux")
+    title:SetTextColor(1, 0.82, 0)
 
     local version = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
     version:SetPoint("RIGHT", titleBg, "RIGHT", -34, 0)

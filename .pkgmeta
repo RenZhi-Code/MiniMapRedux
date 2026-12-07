@@ -1,0 +1,5 @@
+package-as: MiniMapRedux
+enable-nolib-creation: no
+ignore:
+  - .github
+  - README.md

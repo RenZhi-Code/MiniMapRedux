@@ -2,7 +2,7 @@
 
 MiniMap Redux gives World of Warcraft a cleaner minimap. It tucks the clutter of addon buttons into a tidy bar and adds data texts: small readouts such as the clock, gold, durability and your guild count. Type `/mmr` to open the settings. The first page is an overview of what's on and off, and you can click any line to go to its settings.
 
-It runs on Retail, WoW Forever and the Classic versions (Classic Era, TBC, Wrath, Cataclysm and Mists). Data texts for things a version of the game doesn't have, such as Mythic+ keystones on Classic, simply aren't offered there.
+It runs on Retail, WoW Forever and the Classic versions (Classic Era, TBC, Wrath and Mists). Data texts for things a version of the game doesn't have, such as Mythic+ keystones on Classic, simply aren't offered there.
 
 ## The minimap
 
